@@ -1,0 +1,8 @@
+{
+  "item.mineguerra.thunder_mace": "Seismic Mace",
+  "item.mineguerra.thunder_mace.desc1": "\u00a77Nullifies fall damage while in inventory",
+  "item.mineguerra.thunder_mace.desc2": "\u00a76[G] Super Jump!",
+  "key.mineguerra.super_jump": "Super Jump",
+  "key.categories.mineguerra": "MineGuerra",
+  "itemGroup.mineguerra": "MineGuerra"
+}

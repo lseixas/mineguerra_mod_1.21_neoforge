@@ -1,0 +1,112 @@
+[23Mar2026 14:50:42.703] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.220, --assetIndex, asset-index, --assetsDir, /Users/leo/.gradle/caches/minecraft/assets, --gameDir, ., --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.220, --fml.neoFormVersion, 20240808.144430]
+[23Mar2026 14:50:42.704] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 21.0.6+8-LTS-188
+[23Mar2026 14:50:42.705] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.6 by Oracle Corporation; OS Mac OS X arch aarch64 version 15.7.3
+[23Mar2026 14:50:42.770] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[23Mar2026 14:50:43.443] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[23Mar2026 14:50:43.493] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.5
+[23Mar2026 14:50:43.500] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.4
+[23Mar2026 14:50:43.505] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.3
+[23Mar2026 14:50:43.511] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.2
+[23Mar2026 14:50:43.517] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.1
+[23Mar2026 14:50:43.578] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.1 got version 4.1
+[23Mar2026 14:50:43.776] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/Users/leo/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23134!/ Service=ModLauncher Env=CLIENT
+[23Mar2026 14:50:43.828] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.220.jar" [locator: neoforge devenv provider ([/Users/leo/CodeWorkspace/Random/mineguerra_mod_1.21_neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.220/neoforge-21.1.220.jar])]
+[23Mar2026 14:50:43.840] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.220.jar" [locator: neoforge devenv provider ([/Users/leo/CodeWorkspace/Random/mineguerra_mod_1.21_neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.220/neoforge-21.1.220.jar])]
+[23Mar2026 14:50:43.847] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "main" [locator: userdev mods and services, reader: mod manifest]
+[23Mar2026 14:50:43.853] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.220.jar" [locator: userdev mods and services, reader: mod manifest]
+[23Mar2026 14:50:43.862] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.0.jar" [locator: userdev mods and services, reader: mod manifest]
+[23Mar2026 14:50:43.912] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: library:mixinextras.neoforge. Using Mod File: /Users/leo/.gradle/caches/modules-2/files-2.1/io.github.llamalad7/mixinextras-neoforge/0.5.0/d734b83ce6542bb70ea31755c1595b88992dbe65/mixinextras-neoforge-0.5.0.jar
+[23Mar2026 14:50:43.912] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 1 dependencies adding them to mods collection
+[23Mar2026 14:50:43.913] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.220.jar" [parent: neoforge-21.1.220.jar, locator: jarinjar, reader: mod manifest]
+[23Mar2026 14:50:43.913] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.1 (minecraft)
+		MineGuerra 1.0.0 (mineguerra)
+		NeoForge 21.1.220 (neoforge)
+[23Mar2026 14:50:44.085] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Apple M4 GL version 4.1 Metal - 89.4, Apple
+[23Mar2026 14:50:44.195] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.220, --gameDir, ., --assetsDir, /Users/leo/.gradle/caches/minecraft/assets, --assetIndex, asset-index]
+[23Mar2026 14:50:44.900] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 179 milliseconds
+[23Mar2026 14:50:45.252] [pool-7-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[23Mar2026 14:50:47.501] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23Mar2026 14:50:47.502] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23Mar2026 14:50:47.503] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[23Mar2026 14:50:47.503] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[23Mar2026 14:50:47.504] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23Mar2026 14:50:47.558] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/Users/leo/CodeWorkspace/Random/mineguerra_mod_1.21_neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.220/neoforge-21.1.220.jar%23188!/assets/.mcassetsroot' uses unexpected schema
+[23Mar2026 14:50:47.558] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/Users/leo/CodeWorkspace/Random/mineguerra_mod_1.21_neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.220/neoforge-21.1.220.jar%23188!/data/.mcassetsroot' uses unexpected schema
+[23Mar2026 14:50:47.566] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[23Mar2026 14:50:47.570] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[23Mar2026 14:50:47.598] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[23Mar2026 14:50:47.835] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.220, for MC 1.21.1
+[23Mar2026 14:50:48.307] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [mineguerra]
+[23Mar2026 14:50:48.436] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/mineguerra, mod/neoforge
+[23Mar2026 14:50:48.484] [Worker-Main-7/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[23Mar2026 14:50:48.550] [Worker-Main-6/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[23Mar2026 14:50:49.354] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[23Mar2026 14:50:49.355] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[23Mar2026 14:50:49.463] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device MacBook Air Speakers
+[23Mar2026 14:50:49.465] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[23Mar2026 14:50:49.542] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[23Mar2026 14:50:49.552] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[23Mar2026 14:50:49.552] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[23Mar2026 14:50:49.552] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[23Mar2026 14:50:49.553] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[23Mar2026 14:50:49.566] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[23Mar2026 14:50:49.567] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[23Mar2026 14:50:49.567] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[23Mar2026 14:50:49.567] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[23Mar2026 14:50:49.635] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[23Mar2026 14:50:49.636] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[23Mar2026 14:50:49.636] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[23Mar2026 14:50:49.636] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[23Mar2026 14:50:49.636] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[23Mar2026 14:50:49.671] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[23Mar2026 14:50:49.726] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[23Mar2026 14:51:11.294] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1290 recipes
+[23Mar2026 14:51:11.362] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1399 advancements
+[23Mar2026 14:51:28.208] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[23Mar2026 14:51:28.208] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[23Mar2026 14:51:28.452] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[23Mar2026 14:51:28.483] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[23Mar2026 14:51:28.590] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[23Mar2026 14:51:28.599] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[23Mar2026 14:51:28.599] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[23Mar2026 14:51:28.607] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 142 ms
+[23Mar2026 14:51:28.864] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:983db340] logged in with entity id 1 at (2.5, -60.0, 0.5)
+[23Mar2026 14:51:28.872] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[23Mar2026 14:51:28.937] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[23Mar2026 14:51:34.891] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[23Mar2026 14:51:34.898] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[test superflat]'/minecraft:overworld
+[23Mar2026 14:51:34.903] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[test superflat]'/minecraft:the_nether
+[23Mar2026 14:51:34.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[test superflat]'/minecraft:the_end
+[23Mar2026 14:51:39.093] [Render thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[23Mar2026 14:51:39.097] [Render thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Started serving on 55482
+[23Mar2026 14:51:39.108] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Local game hosted on port [55482]
+[23Mar2026 14:51:41.274] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Creative Mode]
+[23Mar2026 14:51:41.284] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[23Mar2026 14:52:07.505] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Survival Mode]
+[23Mar2026 14:52:07.507] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
+[23Mar2026 14:52:10.617] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Creative Mode]
+[23Mar2026 14:52:10.621] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[23Mar2026 14:52:14.117] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Survival Mode]
+[23Mar2026 14:52:14.123] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
+[23Mar2026 14:52:23.682] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Creative Mode]
+[23Mar2026 14:52:23.682] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[23Mar2026 14:53:42.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Survival Mode]
+[23Mar2026 14:53:42.692] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
+[23Mar2026 14:53:57.693] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
+[23Mar2026 14:53:57.694] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
+[23Mar2026 14:53:57.696] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[23Mar2026 14:53:57.741] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[23Mar2026 14:53:57.741] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[23Mar2026 14:53:57.741] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[23Mar2026 14:53:57.983] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[test superflat]'/minecraft:overworld
+[23Mar2026 14:53:58.029] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[test superflat]'/minecraft:the_nether
+[23Mar2026 14:53:58.037] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[test superflat]'/minecraft:the_end
+[23Mar2026 14:53:58.048] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (test superflat): All chunks are saved
+[23Mar2026 14:53:58.048] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23Mar2026 14:53:58.048] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23Mar2026 14:53:58.048] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[23Mar2026 14:53:59.474] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
